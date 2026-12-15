@@ -1,4 +1,4 @@
-# CLAUDE.md — kin3o
+# kin3o agent instructions
 
 > **@afromero/kin3o** — AI-powered Lottie animation generator CLI
 
