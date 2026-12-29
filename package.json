@@ -39,18 +39,20 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
-    "@dotlottie/dotlottie-js": "^1.6.3",
     "commander": "^13.0.0",
+    "fflate": "^0.8.4",
     "lottie-react": "^2.4.1",
     "open": "^10.1.0",
-    "puppeteer-core": "^26.3.0"
+    "puppeteer-core": "^26.3.0",
+    "yauzl": "^3.4.0"
   },
   "devDependencies": {
     "@types/node": "^22.13.0",
+    "@types/yauzl": "^3.4.0",
     "tsx": "^4.0.0",
     "typescript": "^5.7.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   }
 }
