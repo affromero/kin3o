@@ -17,11 +17,12 @@ import { startViewServer } from './view.js';
 import { exportAnimation, parseResolution, extractLottieJsonFromFile, extractAnimationMeta, detectChromePath, detectFfmpeg } from './export.js';
 
 const program = new Command();
+const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf-8'));
 
 program
   .name('kin3o')
   .description('AI-powered Lottie animation generator')
-  .version('0.1.0');
+  .version(version);
 
 interface GenerateOptions {
   provider?: string;
