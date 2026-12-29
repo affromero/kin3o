@@ -52,5 +52,12 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "get-uri": {
+      "basic-ftp": "^6.2.6"
+    },
+    "file-type@^19.0.0": "^21.3.4",
+    "valibot@^0.13.0": "^1.6.0"
   }
 }
