@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1] - 2026-12-28
+
+### Fixed
+- The landing page now checks the integrity of lottie-web before running it. ([#13](https://github.com/affromero/kin3o/pull/13))
+
+### Changed
+- The release workflow verifies the four landing page files and records their hashes. The CLI is unchanged.
+
 ## [0.3.0] - 2026-04-15
 
 ### Added
