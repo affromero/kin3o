@@ -10,11 +10,11 @@ kin3o generates Lottie JSON animations and interactive dotLottie state machines 
 
 | Layer | Technology |
 |-------|------------|
-| Runtime | Node.js + tsx (dev) / tsc → dist (npm) |
+| Runtime | Node.js 22.12+ with tsx for development and tsc for npm |
 | Language | TypeScript (strict mode) |
 | CLI | Commander.js |
 | AI | Claude Code CLI, Codex CLI, Anthropic API |
-| Packaging | @dotlottie/dotlottie-js (create/read .lottie files) |
+| Packaging | fflate writes .lottie files and yauzl reads them |
 | Preview | Standalone HTML + lottie-web / dotlottie-web |
 | Export | puppeteer-core (frame capture) + FFmpeg (encoding) |
 | Tests | Node test runner (`node --test`) |
@@ -140,7 +140,7 @@ examples/
 - **Validation**: structural checks + auto-fix for common AI mistakes (0-255 colors, missing fields)
 - **Interactive mode**: `--interactive` flag → multi-animation envelope + state machine → .lottie ZIP
 - **State machine validation**: initial state, animation refs, transition targets, guard/input refs
-- **dotLottie packaging**: @dotlottie/dotlottie-js for .lottie ZIP creation and reading
+- **dotLottie packaging** uses the size and entry limits in `src/packager.ts` when reading and writing archives.
 - **Prompt barrel**: all prompts/examples/tokens imported via `src/prompts/index.ts`
 - **Refinement**: `refine` command reads existing output, sends current JSON + instruction to AI, writes versioned output (e.g. `anim-v2.json`)
 - **Marketplace**: LottieFiles GraphQL API at `graphql.lottiefiles.com` — search/browse/download (no auth), publish (auth required)

@@ -38,19 +38,19 @@
     "prepublishOnly": "npm run ci && npm run build"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.78.0",
-    "commander": "^13.0.0",
+    "@anthropic-ai/sdk": "^0.137.0",
+    "commander": "^15.1.0",
     "fflate": "^0.8.4",
-    "lottie-react": "^2.4.1",
-    "open": "^10.1.0",
+    "lottie-react": "^3.1.2",
+    "open": "^11.0.4",
     "puppeteer-core": "^26.3.0",
     "yauzl": "^3.4.0"
   },
   "devDependencies": {
-    "@types/node": "^22.13.0",
+    "@types/node": "^26.6.12",
     "@types/yauzl": "^3.4.0",
     "tsx": "^4.0.0",
-    "typescript": "^5.7.0"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=22.12.0"
