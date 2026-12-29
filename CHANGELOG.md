@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- The CLI requires Node.js 22.12.0 or later.
+- The dotLottie reader and writer now limit archive size and reject missing or duplicate entries. Existing v1 and v2 animations can still be read.
+
+### Fixed
+- `kin3o --version` reads the installed package version.
+
 ## [0.3.1] - 2026-12-28
 
 ### Fixed

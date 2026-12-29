@@ -241,8 +241,15 @@ Or set `CHROME_PATH` and `FFMPEG_PATH` environment variables to custom paths.
 
 ## Development
 
+Building this branch requires Node.js 22.12.0 or later. The published 0.3.1
+release still supports Node.js 18.
+
+The CLI reads dotLottie v1 and v2 files and writes v2. It accepts archives
+up to 32 MiB with at most 512 entries. Each uncompressed entry can use up
+to 16 MiB, with a 64 MiB total across the archive.
+
 ```bash
-npm install
+npm ci
 npm run typecheck    # Type check
 npm run test         # Run tests (node --test)
 npm run ci           # typecheck + test
