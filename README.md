@@ -119,7 +119,7 @@ kin3o view output/animation.lottie --port 3000         # Specific port
 | Flag | Description |
 |------|-------------|
 | `-p, --provider <name>` | AI provider (`claude-code`, `codex`, `anthropic`) |
-| `-m, --model <name>` | Model (`sonnet`, `opus`, `haiku`, `codex`) |
+| `-m, --model <name>` | Model (`sonnet`, `opus`, `fable`, `haiku`, `gpt-6.2-sol`, `gpt-6.3-astra`) |
 | `-o, --output <path>` | Output filename |
 | `--no-preview` | Skip browser preview |
 | `-i, --interactive` | Generate interactive state machine (`.lottie` output) |

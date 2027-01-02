@@ -49,7 +49,7 @@ export interface ProviderDiagnosis {
 export const PROVIDERS: Record<string, ProviderConfig> = {
   'claude-code': {
     displayName: 'Claude Code (Max/Pro)',
-    models: ['sonnet', 'opus', 'haiku'],
+    models: ['sonnet', 'opus', 'fable', 'haiku'],
     defaultModel: 'sonnet',
     isAvailable: async () => {
       if (!hasBinary('claude')) return false;
@@ -61,8 +61,8 @@ export const PROVIDERS: Record<string, ProviderConfig> = {
   },
   codex: {
     displayName: 'OpenAI Codex (CLI)',
-    models: ['gpt-5.4', 'gpt-5.3-codex', 'gpt-5.3-codex-spark', 'codex-mini-latest'],
-    defaultModel: 'codex-mini-latest',
+    models: ['gpt-6.3-astra', 'gpt-6.2-sol', 'gpt-6.1-terra', 'gpt-6-luna'],
+    defaultModel: 'gpt-6.2-sol',
     isAvailable: async () => {
       if (!hasBinary('codex')) return false;
       return existsSync(join(home, '.codex', 'auth.json'));
